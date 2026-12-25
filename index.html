@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101d32">
+<title>ملف القضية رقم 001 | الأستاذة أسما ⚖</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#49343b;--muted:#927b80;--rose:#c96f82;--rose2:#e9a6ad;--wine:#874b60;--cream:#fff8f5;--paper:#fffdfb;--line:#f0dfe0;--gold:#c49a62;--shadow:0 18px 55px rgba(116,65,78,.10)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',sans-serif;overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer}
+.ambient{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(circle at 10% 10%,#f9e5e4 0,transparent 32%),radial-gradient(circle at 90% 35%,#f6e8dc 0,transparent 30%),#fffaf7}
+.ambient:before,.ambient:after{content:'✿';position:absolute;color:#e7b9b9;opacity:.13;font-size:240px;animation:drift 18s ease-in-out infinite}.ambient:before{top:8%;left:-60px}.ambient:after{bottom:5%;right:-60px;animation-delay:-8s}
+@keyframes drift{50%{transform:translate(35px,-25px) rotate(18deg)}}@keyframes pulse{50%{transform:scale(1.05);opacity:.32}}
+.wrap{width:min(1080px,92%);margin:auto}.topline{display:flex;justify-content:space-between;align-items:center;padding:22px 0;color:var(--muted);font-size:13px}.brand{font-weight:900;letter-spacing:.4px}.brand span,.mini-heart{color:var(--rose)}
+.hero{min-height:520px;display:grid;place-items:center;text-align:center;padding:60px 18px 76px;position:relative}.hero:before{content:'♡';position:absolute;font-family:Georgia;font-size:clamp(240px,45vw,480px);color:#eecfd0;opacity:.20;line-height:1;z-index:-1;animation:pulse 5s ease-in-out infinite}
+.eyebrow{color:var(--gold);font-size:12px;letter-spacing:2px;font-weight:900}.hero h1{font-family:'Amiri',serif;font-size:clamp(48px,9vw,88px);font-weight:700;color:var(--wine);margin:12px 0 2px;line-height:1.15}.hero p{max-width:650px;color:#866f75;font-size:16px;line-height:2;margin:12px auto 26px}
+.hero-actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}.btn{border:0;border-radius:999px;padding:12px 24px;background:var(--wine);color:white;box-shadow:0 8px 22px #874b6028;transition:.25s}.btn:hover{transform:translateY(-3px)}.btn.light{background:#fff;color:var(--wine);border:1px solid var(--line);box-shadow:none}.scrollhint{margin-top:35px;color:#b69da2;font-size:12px}
+.section{padding:35px 0 54px}.section-head{text-align:center;margin:0 auto 25px}.section-head .kicker{color:var(--gold);font-size:11px;font-weight:900;letter-spacing:2px}.section-head h2{font-family:'Amiri',serif;color:var(--wine);font-size:36px;margin:3px 0}.section-head p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}.card{background:rgba(255,253,251,.9);border:1px solid var(--line);border-radius:24px;padding:24px;box-shadow:var(--shadow);position:relative;overflow:hidden}.card:after{content:'✧';position:absolute;left:18px;top:10px;color:#d8b2a8;font-size:23px;opacity:.6}.wide{grid-column:1/-1}.card h3{margin:0 0 8px;color:var(--wine);font-size:18px}.card p{color:#88747a;line-height:1.9;margin:0}.icon{font-size:27px;margin-bottom:8px}
+.daily{background:linear-gradient(135deg,#fff 0%,#fff0ee 100%);text-align:center;padding:32px}.daily .message{font-family:'Amiri',serif;font-size:25px;line-height:1.9;color:#76505b;margin:12px auto;max-width:760px}.tiny{font-size:12px;color:#b69da2}
+.field{width:100%;border:1px solid var(--line);background:#fffaf8;border-radius:14px;padding:13px 15px;color:var(--ink);outline:none;transition:.2s}.field:focus{border-color:var(--rose2);box-shadow:0 0 0 4px #e9a6ad22}textarea.field{min-height:112px;resize:vertical}.send{margin-top:12px;border:0;border-radius:13px;background:#a85f73;color:white;padding:11px 18px;font-weight:700}.status{font-size:13px;margin-top:10px;color:#54866e;min-height:20px}
+.question{font-size:20px;font-weight:800;color:var(--wine);line-height:1.7;margin:10px 0 15px}.pill{border:1px solid var(--line);background:#fff;border-radius:999px;padding:8px 14px;color:#76505b}.pill:hover,.pill.selected{background:#f9e8e8;border-color:#e5b8bd}.options{display:flex;gap:9px;flex-wrap:wrap}
+.letter{background:#fff9f2;border:1px solid #f0e2d0;border-radius:18px;padding:22px;font-family:'Amiri',serif;font-size:20px;line-height:2.1;color:#75535a}.letter strong{color:var(--wine)}
+.games{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.game{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;text-align:center;transition:.2s}.game:hover{transform:translateY(-4px);box-shadow:var(--shadow)}.game .gicon{font-size:30px}.game h3{font-size:15px;margin:5px 0;color:var(--wine)}.game p{font-size:12px;line-height:1.7;margin:0 0 10px}.game button{border:1px solid var(--line);background:#fff8f6;border-radius:30px;padding:7px 15px;color:var(--wine);font-size:12px;font-weight:700}
+.gamepanel{display:none;margin-top:16px;background:#fff9f7;border:1px solid var(--line);border-radius:20px;padding:20px}.gamepanel.active{display:block}.memory{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;max-width:340px;margin:14px auto}.tile{aspect-ratio:1;border:1px solid #e9cdd0;background:#fff;border-radius:13px;font-size:24px;color:var(--wine)}.tile.open,.tile.done{background:#f9e5e5}.wheel{width:170px;height:170px;border-radius:50%;margin:15px auto;background:conic-gradient(#f4d6d5 0 60deg,#fff0dc 60deg 120deg,#ead9ec 120deg 180deg,#f5e2d5 180deg 240deg,#f4d6d5 240deg 300deg,#fff0dc 300deg);display:grid;place-items:center;border:7px solid white;box-shadow:var(--shadow);font-size:34px;transition:transform .6s}.board{display:grid;grid-template-columns:repeat(3,70px);gap:7px;justify-content:center;margin:12px}.cell{height:70px;border:1px solid var(--line);border-radius:12px;background:#fff;font-size:28px;color:var(--wine)}.bubbles{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;min-height:100px}.bubble{border:0;border-radius:50%;width:48px;height:48px;background:#f3d7d9;color:#874b60;font-size:20px}.bubble:nth-child(3n){background:#f7e7d3}.score{color:var(--wine);font-weight:800}
+.music-note{border:1px dashed #e7c6c8;border-radius:18px;padding:20px;text-align:center;background:#fff9f7;color:#8a6c73;line-height:1.9}
+.footer{text-align:center;padding:20px 0 45px;color:#b59da2;font-size:12px}.toast{position:fixed;bottom:25px;left:50%;transform:translateX(-50%);background:#684451;color:white;padding:10px 18px;border-radius:30px;opacity:0;pointer-events:none;transition:.3s;z-index:50;max-width:90%;text-align:center}.toast.show{opacity:1}
+.lock{position:fixed;inset:0;background:linear-gradient(145deg,#fff6f2,#f7e5e6);z-index:100;display:grid;place-items:center;padding:20px;transition:.6s}.lock.hide{opacity:0;pointer-events:none}.lockbox{max-width:390px;width:100%;text-align:center;background:#fffdfb;border:1px solid var(--line);border-radius:28px;padding:38px 28px;box-shadow:var(--shadow)}.lockbox .heart{font-size:42px}.lockbox h2{font-family:'Amiri',serif;font-size:35px;color:var(--wine);margin:8px}.lockbox p{color:var(--muted);font-size:13px;line-height:1.8}.lockbox input{text-align:center;direction:ltr;letter-spacing:5px;margin:12px 0}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.games{grid-template-columns:repeat(2,minmax(0,1fr))}.hero{min-height:460px}.card{padding:20px}.topline{padding:16px 0}.daily .message{font-size:22px}}
+</style>
+
+<style>
+:root{--ink:#17243a;--muted:#748096;--rose:#b68a45;--rose2:#d7b978;--wine:#14243d;--cream:#f2f3f5;--paper:#fff;--line:#dce1e8;--gold:#c5a15e;--shadow:0 18px 55px rgba(16,29,50,.10)}
+body{background:#f1f3f6;color:var(--ink)}
+.ambient{background:radial-gradient(circle at 10% 10%,#e2e8f0 0,transparent 32%),radial-gradient(circle at 90% 35%,#eee5d4 0,transparent 30%),#f4f5f7}
+.ambient:before,.ambient:after{content:'⚖';color:#c5a15e;opacity:.08}
+.topline{color:#68758a}.brand span,.mini-heart{color:#c5a15e}
+.hero:before{content:'§';font-family:Georgia;color:#c5a15e;opacity:.10}
+.eyebrow,.section-head .kicker{color:#a17c3e}
+.hero h1,.section-head h2{color:#14243d}
+.hero p,.section-head p{color:#68758a}
+.btn{background:#14243d;box-shadow:0 8px 22px #14243d24}
+.btn.light{color:#14243d;border-color:#d9c9a7;background:#fff}
+.card,.game{background:rgba(255,255,255,.96);border-color:#dce1e8;box-shadow:0 14px 38px rgba(20,36,61,.07)}
+.card:after{content:'§';color:#c5a15e}
+.card h3,.game h3,.question,.score{color:#14243d}
+.card p,.game p{color:#68758a}
+.daily{background:linear-gradient(135deg,#fff 0%,#f3f5f8 100%);border-top:4px solid #c5a15e}
+.daily .message{color:#263a57}
+.field{background:#fbfcfd;border-color:#dce1e8;color:#17243a}
+.field:focus{border-color:#c5a15e;box-shadow:0 0 0 4px #c5a15e22}
+.send{background:#14243d}
+.pill{border-color:#dce1e8;color:#263a57}
+.pill:hover,.pill.selected{background:#f3ead8;border-color:#c5a15e}
+.letter{background:#f8f7f3;border-color:#e6dcc8;color:#34445c}
+.letter strong{color:#9a7439}
+.game button{border-color:#dce1e8;background:#f7f8fa;color:#14243d}
+.gamepanel{background:#f8f9fb;border-color:#dce1e8}
+.tile.open,.tile.done{background:#eee5d3}
+.wheel{border-color:#fff;box-shadow:0 12px 30px #14243d18}
+.cell{border-color:#dce1e8;color:#14243d}
+.bubble{background:#e6eaf0;color:#14243d}
+.bubble:nth-child(3n){background:#f1e6d0}
+.music-note{border:1px solid #e2d6bd;background:#faf9f5;color:#34445c}
+.lock{background:linear-gradient(145deg,#edf0f4,#e4e8ef)}
+.lockbox{background:#fff;border-color:#dce1e8}
+.lockbox .heart{color:#c5a15e}
+.lockbox h2{color:#14243d}
+.toast{background:#14243d}
+.footer{color:#7d8798}
+@media(max-width:700px){.hero{min-height:440px}}
+</style>
+
+
+<style>
+.music-card{border-top:4px solid #c5a15e}
+.music-intro{display:flex;align-items:center;gap:14px;padding:4px 4px 18px;border-bottom:1px solid #e7e9ed}
+.music-intro>span{width:48px;height:48px;border-radius:15px;background:#f2eadb;color:#98743d;display:grid;place-items:center;font-size:25px}
+.music-intro b{display:block;color:#14243d;font-size:17px}
+.music-intro small{display:block;color:#778297;margin-top:3px}
+.track-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.track-link{display:flex;align-items:center;gap:12px;padding:14px;border:1px solid #e0e4e9;border-radius:16px;background:#fbfcfd;text-decoration:none;color:#17243a;transition:.2s}
+.track-link:hover{transform:translateY(-2px);border-color:#c5a15e;background:#fff}
+.track-no{width:38px;height:38px;border-radius:12px;background:#14243d;color:#f3dfb7;display:grid;place-items:center;font-weight:900;font-size:12px}
+.track-link b{display:block;font-size:14px}.track-link small{display:block;color:#7c8799;font-size:11px;margin-top:3px}
+.track-play{margin-right:auto;color:#a17c3e;font-size:16px}
+.music-warning{font-size:12px!important;color:#8a7654!important;line-height:1.9;margin-top:17px!important;padding:12px 14px;background:#f8f4eb;border-radius:12px}
+@media(max-width:600px){.track-list{grid-template-columns:1fr}}
+</style>
+
+</head>
+<body>
+<div class="ambient"></div>
+<div class="lock" id="lock"><div class="lockbox"><div class="heart">♡</div><div class="eyebrow">THE ASMA LEGAL FILE • CASE 001</div><h2>يا أسما..</h2><p>ملف سري للغاية: الأستاذة أسما.. متهمة بالشطارة وخفة الدم وسرقة الضحكة من غير إذن 😂<br>ادخلي بكلمة السر اللي اتفقتوا عليها 💗</p><input id="pass" class="field" type="password" placeholder="كلمة السر"><button class="btn" style="width:100%" onclick="unlock()">افتحي ملف القضية يا أستاذة ⚖</button><div id="lockerr" class="status" style="color:#b65c70"></div></div></div>
+<header class="wrap topline"><div class="brand">THE ASMA LAW OFFICE <span>§</span></div><div>ملف رقم 001: الشقاوة مع سبق الإصرار <span class="mini-heart">♥</span></div></header>
+<main>
+<section class="hero wrap"><div><div class="eyebrow">CASE FILE NO. 001 • CONFIDENTIAL</div><h1>الأستاذة أسما.. محامية الشقاوة 😂</h1><p>محامية شاطرة تعرف ترتّب حجتها وتكسب قضيتها.. بس قدام الأكل السريع وخروجة حلوة وضحكة من القلب، كل القوانين بتتقلب! النوم؟ الأستاذة بتتعامل معاه كأنه جلسة اختيارية 😂</p><div class="hero-actions"><button class="btn" onclick="document.getElementById('surprise').scrollIntoView({behavior:'smooth'})">افتحي أول مفاجأة ♡</button><button class="btn light" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">يا بطلة.. يلا نلعب 🎮</button></div><div class="scrollhint">اتفضلي يا فندم.. هيئة المحكمة مستنياكي، والجلسة منعقدة ↓</div></div></section>
+<div class="wrap">
+<section class="section" id="surprise"><div class="card daily wide"><div class="eyebrow">DAILY COURT SESSION</div><div class="icon">⚖️💗</div><div class="message" id="dailyMessage">فيه ناس بتدخل اليوم فتخليه أحلى من غير ما تعمل مجهود.. وأسما من النوع اللي يضحّكك حتى وإنت مش ناوي تضحك. ربنا يديم خفة دمك يا صاحبة الحضور الحلو.</div><div class="tiny">حيثيات الحكم: أسما تستحق يومًا لطيفًا وضحكة كبيرة 😂</div><button class="pill" style="margin-top:16px" onclick="newDaily()">اطلبي حيثيات حكم جديدة ✨</button></div></section>
+
+<section class="section"><div class="section-head"><div class="kicker">THE ASMA CASE FILE</div><h2>ملف الأستاذة أسما.. أسرار المهنة والشقاوة 😎</h2><p>بعد الاطلاع على الأدلة وسماع الشهود.. ثبت إننا أمام شخصية استثنائية.</p></div><div class="grid">
+<div class="card"><div class="icon">⚖️</div><h3>الأستاذة المحامية</h3><p>شاطرة في شغلها، فاهمة هي بتعمل إيه، وعندها شخصية تعرف تدافع عن رأيها. بس نرجو من هيئة المحكمة مراعاة إن اللي قدامها ممكن يكون بيهزر مش بيقدم مذكرة دفاع 😂</p></div>
+<div class="card"><div class="icon">😂</div><h3>مصدر الضحك المعتمد</h3><p>دمها خفيف بطريقة تخلي الضحكة تطلع من غير استئذان. عندها موهبة تحويل الكلام العادي لموقف يضحّك، ودي موهبة مش موجودة عند أي حد.</p></div>
+<div class="card"><div class="icon">🍔</div><h3>قلبها مع الأكل السريع</h3><p>القرارات المصيرية محتاجة تفكير.. إلا قرار الأكل السريع، ده غالبًا بيتاخد في ثواني. وأي خروجة من غير أكلة حلوة تعتبر ناقصة في نظر لجنة التقييم.</p></div>
+<div class="card"><div class="icon">🚗</div><h3>الخروجة ليها شروط</h3><p>أسما بتحب الخروجات، بس مش أي خروجة مع أي حد. الشخص اللي بتحبه هو اللي يفرق، لأن اللمة الحلوة مش بالمكان قد ما هي بالصحبة.</p></div>
+<div class="card"><div class="icon">🌙</div><h3>عدوة النوم اللدودة</h3><p>بتنام قليل جدًا، وكأن اليوم عندها 36 ساعة والباقي بيشتغلوا بنظامها. يا أستاذة، حتى المحامين محتاجين يناموا.. الراحة مش مخالفة للقانون!</p></div>
+<div class="card"><div class="icon">🎮</div><h3>لاعبة أونلاين ومنافسة</h3><p>بتحب الألعاب الأونلاين، يعني الضحك ممكن يتحول في ثانية لتحدي وتركيز ومنافسة. بس لو خسرت، نرجو عدم تقديم استئناف على نتيجة اللعبة 😂</p></div>
+<div class="card wide"><div class="icon">🏆</div><h3>الحكم النهائي</h3><p>بعد الاطلاع على خفة الدم، والشطارة في الشغل، وحب الخروجات والأكل والألعاب، وبعد مراجعة سجل السهر الطويل.. حكمت المحكمة إن أسما شخصية ليها طابعها الخاص، وممنوع استبدالها أو تقليدها. الحكم نهائي وغير قابل للنقض، إلا لو فيه عرض أكل سريع مغري 🍟😂</p></div>
+</div></section>
+
+<section class="section"><div class="section-head"><div class="kicker">LITTLE MOMENTS & HONEST TALK</div><h2>ركن الصراحة والفضفضة</h2><p>مساحة للكلام والضحك والأسئلة.. خدي راحتك يا أسما 💞</p></div><div class="grid">
+<div class="card"><div class="icon">💌</div><h3>سؤال من القلب</h3><div class="question" id="question">إيه أكتر خروجة نفسك تعيشيها، ومع مين تحبي تكون؟</div><textarea class="field" id="answer" placeholder="احكي براحتك.. الإجابة عندك يا أستاذة"></textarea><button class="send" onclick="sendAnswer()">تسجيل الإجابة في المحضر 💗</button><div class="status" id="answerStatus"></div><button class="pill" onclick="nextQuestion()">سؤال جديد ↻</button></div>
+<div class="card"><div class="icon">🤍</div><h3>صندوق المصارحة</h3><p style="margin-bottom:12px">هنا مفيش إجابة صح أو غلط.. اكتبي أي حاجة نفسك تقوليها، حاجة فرحتك أو ضايقتك أو حتى كلام عمرك ما عرفتي تقوليه.</p><textarea class="field" id="confession" placeholder="مساحة للكلام اللي جواكي..."></textarea><button class="send" onclick="sendConfession()">ابعتي المصارحة 💌</button><div class="status" id="confessionStatus"></div></div>
+<div class="card"><div class="icon">🌸</div><h3>اختاري مودك النهارده</h3><p>المحامية أسما حالتها إيه النهارده؟</p><div class="options" style="margin:15px 0"><button class="pill" onclick="sendMood('مبسوطة 😊')">مبسوطة 😊</button><button class="pill" onclick="sendMood('عايزة أخرج 🚗')">عايزة أخرج 🚗</button><button class="pill" onclick="sendMood('جعانة 🍔')">جعانة 🍔</button><button class="pill" onclick="sendMood('محتاجة ضحك 😂')">محتاجة ضحك 😂</button><button class="pill" onclick="sendMood('عايزة أنام.. أخيرًا 😴')">عايزة أنام 😴</button></div><div class="status" id="moodStatus"></div></div>
+<div class="card"><div class="icon">🙈</div><h3>اعترافات أسما الخطيرة</h3><p id="secretText">اعتراف رقم 1: ممكن أسما تقول إنها هتنام بدري.. وبعدها تكتشف إن الفجر قرب وهي لسه صاحيه 😂</p><button class="pill" style="margin-top:14px" onclick="revealSecret()">هات اعتراف تاني</button></div>
+<div class="card wide"><div class="icon">📜</div><h3>كلمتين على جنب</h3><div class="letter"><strong>يا أسما،</strong><br>خليكي دايمًا زي ما إنتِ: خفيفة، تلقائية، شاطرة، وعندك روح بتعرف تخلّي اللي حواليها يضحكوا. شطارتك في شغلك حاجة تتحترم، وخفة دمك حاجة بتتعلق في الذاكرة. أتمنى تفضلي تلاقي وقت للحاجات اللي بتحبيها، وللخروجات اللي بتفرّحك، وللأكل اللي بيظبط المود، وللناس اللي وجودهم مريح لقلبك. ومتفتكريش إنك لازم تكوني قوية ومنجزة طول الوقت.. حتى المحامية الشاطرة محتاجة تفصل وتضحك وتنام شوية! <br><strong>خلي ضحكتك حاضرة.. دي من أحلى تفاصيلك. ♡</strong></div></div>
+<div class="card wide"><div class="icon">⚖️</div><h3>مواد قانون أسما للشقاوة</h3><p>المادة الأولى: الضحك حق أصيل لا يجوز تعطيله. المادة الثانية: الخروجة الحلوة لازم تكون مع حد بنحبه. المادة الثالثة: الأكل السريع سبب مشروع لتحسين الحالة المزاجية. المادة الرابعة: السهر مش إنجاز يا أستاذة، نامي شوية. المادة الخامسة: أي حد يخسر قدام أسما في لعبة أونلاين من حقه يطلب إعادة.. مرة واحدة بس! 😂</p></div>
+</div></section>
+
+<section class="section" id="games"><div class="section-head"><div class="kicker">PLAY TIME, COUNSELOR!</div><h2>تحديات وألعاب لأسما 🎮</h2><p>ست قضايا خفيفة.. اختبري ذكاءك بعيدًا عن منصة القضاء.</p></div><div class="games">
+<div class="game"><div class="gicon">🧠</div><h3>ذاكرة القلوب</h3><p>اقلبي الكروت وطلّعي كل اتنين شبه بعض.</p><button onclick="openGame('memory')">العبي دلوقتي</button></div>
+<div class="game"><div class="gicon">🎡</div><h3>عجلة الشقاوة</h3><p>لفّي العجلة وشوفي الحكم الصادر بحقك.</p><button onclick="openGame('wheel')">لفّي العجلة</button></div>
+<div class="game"><div class="gicon">⭕</div><h3>إكس أو</h3><p>قدام الكمبيوتر.. ورينا مين المحامي الأذكى.</p><button onclick="openGame('xo')">ابدئي اللعب</button></div>
+<div class="game"><div class="gicon">🍟</div><h3>خمني الكلمة</h3><p>تلميح صغير، وعليكي تعرفي الكلمة.</p><button onclick="openGame('word')">خمني</button></div>
+<div class="game"><div class="gicon">🫧</div><h3>فرقعي الفقاقيع</h3><p>اجمعي أكبر عدد نقاط في 15 ثانية.</p><button onclick="openGame('bubble')">ابدئي التحدي</button></div>
+<div class="game"><div class="gicon">✨</div><h3>فوازير خفيفة</h3><p>أسئلة ذكاء.. ممنوع الاستعانة بمواد القانون!</p><button onclick="openGame('riddle')">ورينا ذكاءك</button></div>
+</div>
+<div class="gamepanel" id="memory"><h3>🧠 ذاكرة القلوب</h3><p>اختاري كارتين متشابهين. <span class="score" id="memMoves">المحاولات: 0</span></p><div class="memory" id="memoryGrid"></div><button class="pill" onclick="initMemory()">ابدئي من جديد ↻</button><div id="memStatus" class="status"></div></div>
+<div class="gamepanel" id="wheel"><h3>🎡 عجلة الشقاوة</h3><div class="wheel" id="wheelFace">⚖️</div><div class="status" id="wheelResult">مستعدة للحكم؟</div><div style="text-align:center"><button class="send" onclick="spinWheel()">إصدار الحكم!</button></div></div>
+<div class="gamepanel" id="xo"><h3>⭕ إكس أو</h3><p style="text-align:center">إنتِ X والكمبيوتر O</p><div class="board" id="xoBoard"></div><div class="status" id="xoStatus">دورك يا أستاذة!</div><div style="text-align:center"><button class="pill" onclick="initXO()">لعبة جديدة</button></div></div>
+<div class="gamepanel" id="word"><h3>🍟 خمني الكلمة</h3><p id="wordHint">التلميح: أكلة سريعة مشهورة.</p><input id="wordInput" class="field" placeholder="اكتبي تخمينك"><button class="send" onclick="guessWord()">تأكيد الإجابة</button><button class="pill" onclick="newWord()">كلمة تانية</button><div class="status" id="wordStatus"></div></div>
+<div class="gamepanel" id="bubble"><h3>🫧 تحدي الفقاقيع</h3><p>الوقت: <b id="bubbleTime">15</b> ثانية — النقاط: <b class="score" id="bubbleScore">0</b></p><div class="bubbles" id="bubbles"></div><button class="send" onclick="startBubbles()">ابدئي 15 ثانية!</button></div>
+<div class="gamepanel" id="riddle"><h3>✨ فزورة سريعة</h3><div class="question" id="riddleQ">إيه الحاجة اللي كل ما تاخدي منها تكبر؟</div><div class="options" id="riddleOpts"></div><div class="status" id="riddleStatus"></div><button class="pill" onclick="nextRiddle()">فزورة جديدة ↻</button></div>
+</section>
+
+
+<section class="section" id="soundtrack">
+ <div class="section-head"><div class="kicker">EVIDENCE AUDIO • ASMA'S PICKS</div>
+ <h2>أدلة صوتية.. على حسن اختيارك 🎧</h2>
+ <p>ستة اختيارات في ملف القضية.. وكل أغنية ليها حيثياتها.</p></div>
+ <div class="card wide music-card">
+  <div class="music-intro"><span>⚖</span><div><b>قائمة الاستماع الرسمية للأستاذة أسما</b>
+  <small>تم ضم 6 روابط إلى ملف القضية. افتحي أي رابط للاستماع.</small></div></div>
+  <div class="track-list"><a class="track-link" href="https://www.file.io/d/ezgN9?referrer=pq7i8xx7p2#1PZfuvtc0V" target="_blank" rel="noopener"><span class="track-no">01</span><span><b>الأغنية رقم 1</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a>
+<a class="track-link" href="https://www.file.io/d/iSzgh?referrer=pq7i8xx7p2#KW90DK4ZPw" target="_blank" rel="noopener"><span class="track-no">02</span><span><b>الأغنية رقم 2</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a>
+<a class="track-link" href="https://www.file.io/d/JpwR9?referrer=pq7i8xx7p2#tjOFBj2e2V" target="_blank" rel="noopener"><span class="track-no">03</span><span><b>الأغنية رقم 3</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a>
+<a class="track-link" href="https://www.file.io/d/a6xuW?referrer=pq7i8xx7p2#QYMLoFp3ob" target="_blank" rel="noopener"><span class="track-no">04</span><span><b>الأغنية رقم 4</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a>
+<a class="track-link" href="https://www.file.io/d/hBasn?referrer=pq7i8xx7p2#BXTs3zqyys" target="_blank" rel="noopener"><span class="track-no">05</span><span><b>الأغنية رقم 5</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a>
+<a class="track-link" href="https://www.file.io/d/HZqEq?referrer=pq7i8xx7p2#xBKb7zQwgk" target="_blank" rel="noopener"><span class="track-no">06</span><span><b>الأغنية رقم 6</b><small>اضغطي لفتح رابط الاستماع</small></span><span class="track-play">▶</span></a></div>
+  <p class="music-warning">تنبيه من سكرتارية المحكمة: روابط File.io قد تكون مؤقتة أو تتوقف بعد مدة. ولتشغيل الأغاني من داخل الصفحة نفسها نحتاج ملفات MP3 مباشرة أو روابط صوت مباشرة ثابتة.</p>
+ </div>
+</section>
+
+</div></main>
+<div class="toast" id="toast">وصلت البسمة؟ 💗</div>
+<footer class="footer">حُرّر هذا الملف خصيصًا للأستاذة أسما.. مع حفظ حقها في الضحك والاستئناف ⚖</footer>
+<script>
+// احتفظنا بكلمة السر الأصلية وبنفس وجهة إرسال إجابات الصراحة والمصارحة.
+const PASSWORD='10122026';
+const MAIL_URL='https://script.google.com/macros/s/AKfycbwyxvjcXPUWVdYIz9PrTbCOUFtRQhvjUHGpgXg055lpJbgEO5WHBjvHOPkoo3xhaI8/exec';
+const MAIL_SECRET='Kholoud_2026_Gift';
+async function sendToMail(type,details){const payload={secret:MAIL_SECRET,type,details,page:'هدية أسما الجديدة',sentAt:new Date().toISOString()};await fetch(MAIL_URL,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(payload)});return true}
+function unlock(){if(document.getElementById('pass').value===PASSWORD){document.getElementById('lock').classList.add('hide');setTimeout(()=>document.getElementById('lock').remove(),700);toast('أهلاً بصاحبة المكان يا أسما 💗')}else document.getElementById('lockerr').textContent='الكلمة مش مظبوطة.. جربي تاني يا أستاذة 🙈'}
+document.getElementById('pass').addEventListener('keydown',e=>{if(e.key==='Enter')unlock()});
+const daily=['فيه ناس بتدخل اليوم فتخليه أحلى من غير ما تعمل مجهود.. وأسما من النوع اللي يضحّكك حتى وإنت مش ناوي تضحك.','يا أستاذة، شطارتك في شغلك واضحة.. بس متنسيش إن الضحك والراحة جزء من جدول الأعمال.','الخروجة الحلوة مش محتاجة مكان غالي.. محتاجة الشخص الصح وأكلة تظبط المود.','لو خفة الدم قضية، فأسما مدانة وبالأدلة القاطعة 😂','أتمنى يومك يبقى لطيف، وشغلك سهل، وأكلك حلو، ونومك أطول من المعتاد شوية.','فيكي خلطة جميلة: عقل يعرف يشتغل، وروح تعرف تهزر، وقلب يحب اللمة الحلوة.'];
+function newDaily(){document.getElementById('dailyMessage').textContent=daily[Math.floor(Math.random()*daily.length)]}
+const questions=['إيه أكتر خروجة نفسك تعيشيها، ومع مين تحبي تكون؟','لو عندك يوم إجازة كامل من غير شغل ولا مسؤوليات، هتعملي فيه إيه؟','إيه أكتر أكلة سريعة ممكن تحسّن مودك فورًا؟','إيه أكتر موقف ضحكك ومش قادرة تنسيه؟','لو هتختاري لعبة أونلاين وتفضلي تلعبِيها طول الليل، هتكون إيه؟','إيه أكتر صفة بتحبيها في نفسك بعيدًا عن شطارتك في الشغل؟','لو النوم بقى اختياري لمدة أسبوع، هتستغلي الوقت في إيه؟','إيه الحاجة الصغيرة اللي ممكن تخلّي يومك أحلى؟','لو حياتك فيلم كوميدي، هتسميه إيه؟','إيه أكتر حاجة نفسك تجربيها قريب؟'];let qi=0;
+function nextQuestion(){qi=(qi+1)%questions.length;document.getElementById('question').textContent=questions[qi];document.getElementById('answer').value='';document.getElementById('answerStatus').textContent=''}
+async function submitMail(type,details,statusId,success){const s=document.getElementById(statusId);s.textContent='جاري إرسال رسالتك...';try{await sendToMail(type,details);s.textContent=success+' (تم إرسال الطلب)'}catch(e){s.textContent='حصلت مشكلة في الإرسال، حاولي تاني.'}}
+function sendAnswer(){let a=document.getElementById('answer').value.trim();if(!a)return document.getElementById('answerStatus').textContent='اكتبي إجابتك الأول 💗';submitMail('إجابة سؤال أسما',{question:document.getElementById('question').textContent,answer:a},'answerStatus','اتسجلت إجابتك يا أستاذة 💗');document.getElementById('answer').value=''}
+function sendConfession(){let c=document.getElementById('confession').value.trim();if(!c)return document.getElementById('confessionStatus').textContent='الصندوق مستني كلامك..';submitMail('مصارحة من أسما',{confession:c},'confessionStatus','وصلت رسالتك.. شكرًا لثقتك 🤍');document.getElementById('confession').value=''}
+function sendMood(m){submitMail('مزاج أسما',{mood:m},'moodStatus','اختيارك وصل 💞')}
+const secrets=['اعتراف رقم 1: ممكن أسما تقول إنها هتنام بدري.. وبعدها تكتشف إن الفجر قرب وهي لسه صاحيه 😂','اعتراف رقم 2: الخروجة من غير أكل سريع محتاجة إعادة نظر في جدول الرحلة.','اعتراف رقم 3: أسما ممكن تكسب في اللعبة، وبعدها تضحك على المنافس كمان.','اعتراف رقم 4: هي بتحب الخروجات، بس الشخص اللي معاها هو أهم جزء في الخروجة.','اعتراف رقم 5: المحامية الشاطرة عندها قدرة تحول أي نقاش عادي لمرافعة كاملة 😂'];function revealSecret(){document.getElementById('secretText').textContent=secrets[Math.floor(Math.random()*secrets.length)]}
+function toast(t){let e=document.getElementById('toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2400)}
+function openGame(id){document.querySelectorAll('.gamepanel').forEach(x=>x.classList.remove('active'));document.getElementById(id).classList.add('active');document.getElementById(id).scrollIntoView({behavior:'smooth',block:'center'});if(id==='memory')initMemory();if(id==='xo')initXO();if(id==='riddle')nextRiddle();if(id==='word')newWord()}
+// لعبة الذاكرة
+let memFirst=null,memLock=false,memFound=0,memMoves=0;function initMemory(){let a=['🍔','⚖️','🎮','🌙','🍔','⚖️','🎮','🌙'].sort(()=>Math.random()-.5);memFirst=null;memLock=false;memFound=0;memMoves=0;document.getElementById('memMoves').textContent='المحاولات: 0';document.getElementById('memStatus').textContent='';let g=document.getElementById('memoryGrid');g.innerHTML='';a.forEach(v=>{let b=document.createElement('button');b.className='tile';b.textContent='♡';b.dataset.v=v;b.onclick=()=>flip(b);g.appendChild(b)})}
+function flip(b){if(memLock||b.classList.contains('open')||b.classList.contains('done'))return;b.textContent=b.dataset.v;b.classList.add('open');if(!memFirst){memFirst=b;return}memMoves++;document.getElementById('memMoves').textContent='المحاولات: '+memMoves;if(memFirst.dataset.v===b.dataset.v){memFirst.classList.add('done');b.classList.add('done');memFirst=null;memFound+=2;if(memFound===8)document.getElementById('memStatus').textContent='برافو يا أسما! كسبتي ذاكرة القلوب 🥳'}else{memLock=true;let old=memFirst;setTimeout(()=>{old.textContent='♡';b.textContent='♡';old.classList.remove('open');b.classList.remove('open');memFirst=null;memLock=false},700)}}
+const surprises=['الحكم الأول: استراحة أكل سريع مستحقة 🍟','الحكم الثاني: ابعتي رسالة لحد بتحبيه وقوليله يومك حلو بوجوده 💗','الحكم الثالث: ممنوع شغل لمدة 10 دقايق.. وقت ضحك! 😂','الحكم الرابع: نامي بدري النهارده.. أيوه ده أمر قضائي 😴','الحكم الخامس: اختاري خروجة جديدة ونفذيها قريب 🚗','الحكم السادس: جولة ألعاب أونلاين والفوز من نصيبك 🎮'];
+function spinWheel(){let f=document.getElementById('wheelFace'),r=document.getElementById('wheelResult');f.style.transform='rotate(720deg)';setTimeout(()=>{f.style.transform='';r.textContent=surprises[Math.floor(Math.random()*surprises.length)]},550)}
+let xo=[],xoEnd=false;function initXO(){xo=Array(9).fill('');xoEnd=false;document.getElementById('xoStatus').textContent='دورك يا أستاذة!';let b=document.getElementById('xoBoard');b.innerHTML='';for(let i=0;i<9;i++){let c=document.createElement('button');c.className='cell';c.onclick=()=>playXO(i);b.appendChild(c)}}
+function checkXO(p){return [[0,1,2],[3,4,5],[6,7,8],[0,3,6],[1,4,7],[2,5,8],[0,4,8],[2,4,6]].some(line=>line.every(i=>xo[i]===p))}
+function playXO(i){if(xo[i]||xoEnd)return;xo[i]='X';renderXO();if(checkXO('X'))return endXO('كسبتي القضية يا أسما! 🥳');if(xo.every(Boolean))return endXO('تعادل.. محتاجين جلسة تانية!');let free=xo.map((v,j)=>v?null:j).filter(v=>v!==null);let pick=free.find(j=>{xo[j]='O';let win=checkXO('O');xo[j]='';return win})??free.find(j=>{xo[j]='X';let block=checkXO('X');xo[j]='';return block})??free[Math.floor(Math.random()*free.length)];xo[pick]='O';renderXO();if(checkXO('O'))endXO('الكمبيوتر كسب الجولة 😄 ارفعي استئناف وجربي تاني');else if(xo.every(Boolean))endXO('تعادل.. مباراة قوية!')}
+function renderXO(){document.querySelectorAll('#xoBoard .cell').forEach((c,i)=>c.textContent=xo[i])}function endXO(t){xoEnd=true;document.getElementById('xoStatus').textContent=t}
+const words=[['برجر','أكلة سريعة مشهورة بين عيش وقطعة لذيذة'],['بطاطس','مقرمشة وغالبًا بتكون جنب الساندوتش'],['محكمة','مكان شغل المحامية'],['قهوة','مشروب ناس كتير بتحبه في الخروجات'],['لعبة','حاجة بنلعبها أونلاين أو مع صحابنا'],['خروجة','فسحة مع ناس بنحبهم']];let wi=0;
+function newWord(){wi=Math.floor(Math.random()*words.length);document.getElementById('wordHint').textContent='التلميح: '+words[wi][1];document.getElementById('wordInput').value='';document.getElementById('wordStatus').textContent=''}
+function guessWord(){let v=document.getElementById('wordInput').value.trim();document.getElementById('wordStatus').textContent=v===words[wi][0]?'صح يا ذكية! 👏':'مش هي دي.. جربي تاني أو خدي كلمة جديدة.'}
+let bubbleTimer=null,bubbleScore=0;function startBubbles(){clearInterval(bubbleTimer);bubbleScore=0;let t=15;document.getElementById('bubbleScore').textContent='0';document.getElementById('bubbleTime').textContent=t;let area=document.getElementById('bubbles');area.innerHTML='';bubbleTimer=setInterval(()=>{t--;document.getElementById('bubbleTime').textContent=t;if(t<=0){clearInterval(bubbleTimer);area.innerHTML='';toast('خلص الوقت! مجموعك '+bubbleScore+' نقطة ⭐')}},1000);let add=setInterval(()=>{if(t<=0){clearInterval(add);return}let b=document.createElement('button');b.className='bubble';b.textContent=['♡','✿','✦','🍟'][Math.floor(Math.random()*4)];b.onclick=()=>{bubbleScore++;document.getElementById('bubbleScore').textContent=bubbleScore;b.remove()};area.appendChild(b);if(area.children.length>12)area.firstChild.remove()},400)}
+const riddles=[['إيه الحاجة اللي كل ما تاخدي منها تكبر؟',['الحفرة','الوردة','الشنطة'],'الحفرة'],['له أسنان ومابيعضش.. إيه هو؟',['المشط','التمساح','المنشار'],'المشط'],['يمشي من غير رجلين ويبكي من غير عينين؟',['السحاب','الساعة','القلم'],'السحاب'],['إيه اللي بيكتب ومابيعرفش يقرأ؟',['القلم','الكتاب','المدرس'],'القلم'],['كل ما يزيد ينقص.. إيه هو؟',['العمر المتبقي','الطول','النور'],'العمر المتبقي']];let ri=0;
+function nextRiddle(){ri=Math.floor(Math.random()*riddles.length);document.getElementById('riddleQ').textContent=riddles[ri][0];document.getElementById('riddleStatus').textContent='';let el=document.getElementById('riddleOpts');el.innerHTML='';riddles[ri][1].forEach(v=>{let b=document.createElement('button');b.className='pill';b.textContent=v;b.onclick=()=>{document.getElementById('riddleStatus').textContent=v===riddles[ri][2]?'إجابة صحيحة! دماغك قانونية فعلًا 🧠':'قريبة.. حاولي تاني يا أستاذة 😄'};el.appendChild(b)})}
+</script>
+</body>
+</html>
